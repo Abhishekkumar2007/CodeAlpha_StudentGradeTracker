@@ -1,0 +1,3 @@
+# Ignore generated files
+students.csv
+*.class
