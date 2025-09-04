@@ -53,7 +53,7 @@ public class Student {
         String gradePart = parts[2];
         Student s = new Student(id, name);
         if (gradePart != null && !gradePart.trim().isEmpty()) {
-            String[] gs = gradePart.split("\|");
+            String[] gs = gradePart.split("\n");
             for (String g : gs) {
                 try {
                     s.addGrade(Integer.parseInt(g.trim()));
